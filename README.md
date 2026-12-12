@@ -28,6 +28,7 @@
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - penetration testing otonom yang menyimpan jejak bukti
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - plugin coding AI: 72 agent, 328 skill, 99 command, TDD dan review otomatis
 - [Awesome Claude Video Motion](https://github.com/zhuyansen/awesome-claude-video-skills) - Awesome Claude Video Motion
+- [Gamedev skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - Gamedev skills
 
 ## Tools
 
