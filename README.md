@@ -3,7 +3,7 @@
 > Kumpulan repo pilihan untuk memperkuat AI coding agent: skills, tools, media, dan tutorial.
 > Semua sudah di-clone di `repos/` untuk referensi cepat, kecuali yang ditandai tidak bisa diakses.
 
-![Skills](https://img.shields.io/badge/skills-18-8A2BE2) ![Tools](https://img.shields.io/badge/tools-12-blue) ![Video](https://img.shields.io/badge/video--media-4-orange) ![Tutorial](https://img.shields.io/badge/tutorial-2-green)
+![Skills](https://img.shields.io/badge/skills-18-8A2BE2) ![Tools](https://img.shields.io/badge/tools-16-blue) ![Video](https://img.shields.io/badge/video--media-4-orange) ![Tutorial](https://img.shields.io/badge/tutorial-2-green)
 
 ---
 
@@ -46,8 +46,8 @@
 - [Codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - codebase-memory-mcp: local code intelligence for AI agents via MCP
 - [REA Video](https://github.com/JuneYaooo/rea-video) - Reverse-engineer any video
 - [Hermes Profiles](https://github.com/magnus919/hermes-profiles) - Hermes Profiles
-- [Reverse Engineering Agent](https://github.com/morluto/rea) - REA
-- [End to End](https://github.com/e2e-inc/e2e) - E2E
+- [Reverse Engineering Agent](https://github.com/morluto/rea) - MCP server untuk reverse engineering binary, aplikasi, dan perilaku runtime
+- [End to End](https://github.com/e2e-inc/e2e) - framework end-to-end testing web dan mobile: agent menjalankan tujuan bahasa natural, hasil dicek dengan assertion
 - [Herdr](https://github.com/herdrdev/herdr) - Herdr
 
 ## Video / Media
